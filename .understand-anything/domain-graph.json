@@ -1,0 +1,1237 @@
+{
+  "version": "1.0.0",
+  "project": {
+    "name": "lavern",
+    "languages": [
+      "avif",
+      "batch",
+      "command",
+      "config",
+      "css",
+      "dockerfile",
+      "example",
+      "html",
+      "javascript",
+      "json",
+      "jsonl",
+      "markdown",
+      "powershell",
+      "python",
+      "shell",
+      "swift",
+      "template",
+      "toml",
+      "txt",
+      "typescript",
+      "unknown",
+      "xml",
+      "yaml"
+    ],
+    "frameworks": [
+      "Fastify",
+      "React",
+      "Vite",
+      "Vitest",
+      "Tailwind CSS"
+    ],
+    "description": "Multi-agent legal system of 67 agent prompts (specialists plus orchestrators) coordinating through a debate protocol — reads documents, posts findings with cited evidence, runs three layers of verification, and pauses at mandatory human gates; Fastify/TypeScript core with a React visualization app, running against Anthropic, Mistral, or local Ollama. Note: this project has over 100 source files; consider scoping analysis to a subdirectory for faster results.",
+    "analyzedAt": "2026-06-13T01:25:14.668844+00:00",
+    "gitCommitHash": "e04d3a6026f462bcd219aa32593de77f62410eba"
+  },
+  "nodes": [
+    {
+      "id": "domain:lavern",
+      "type": "domain",
+      "name": "lavern",
+      "summary": "Multi-agent legal system of 67 agent prompts (specialists plus orchestrators) coordinating through a debate protocol — reads documents, posts findings with cited evidence, runs three layers of verification, and pauses at mandatory human gates; Fastify/TypeScript core with a React visualization app, running against Anthropic, Mistral, or local Ollama. Note: this project has over 100 source files; consider scoping analysis to a subdirectory for faster results.",
+      "tags": [
+        "domain-map"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entities": [],
+        "businessRules": [],
+        "crossDomainInteractions": []
+      }
+    },
+    {
+      "id": "flow:understand-anything-source",
+      "type": "flow",
+      "name": ".understand-anything Source",
+      "summary": "Files grouped under .understand-anything source for repository navigation.",
+      "tags": [
+        "flow"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:understand-anything-source:understandignore",
+      "type": "step",
+      "name": ".understandignore",
+      "filePath": ".understand-anything/.understandignore",
+      "summary": "Unknown source file at `.understand-anything/.understandignore`.",
+      "tags": [
+        "step",
+        "source"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryPoint": ".understand-anything/.understandignore",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "flow:configuration-and-operations",
+      "type": "flow",
+      "name": "Configuration and Operations",
+      "summary": "Files grouped under configuration and operations for repository navigation.",
+      "tags": [
+        "flow"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:configuration-and-operations:env-example",
+      "type": "step",
+      "name": ".env.example",
+      "filePath": ".env.example",
+      "summary": "Configuration file for the config toolchain or runtime at `.env.example`.",
+      "tags": [
+        "step",
+        "configuration"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryPoint": ".env.example",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:configuration-and-operations:gitleaks-toml",
+      "type": "step",
+      "name": ".gitleaks.toml",
+      "filePath": ".gitleaks.toml",
+      "summary": "Configuration file for the toml toolchain or runtime at `.gitleaks.toml`.",
+      "tags": [
+        "step",
+        "configuration"
+      ],
+      "complexity": "simple",
+      "domainMeta": {
+        "entryPoint": ".gitleaks.toml",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:configuration-and-operations:dryrun-scan-json",
+      "type": "step",
+      "name": "dryrun-scan.json",
+      "filePath": ".understand-anything/tmp/dryrun-scan.json",
+      "summary": "Configuration file for the json toolchain or runtime at `.understand-anything/tmp/dryrun-scan.json`.",
+      "tags": [
+        "step",
+        "configuration"
+      ],
+      "complexity": "complex",
+      "domainMeta": {
+        "entryPoint": ".understand-anything/tmp/dryrun-scan.json",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:configuration-and-operations:score-v1-json",
+      "type": "step",
+      "name": "_score-v1.json",
+      "filePath": "evals/jv/_score-v1.json",
+      "summary": "Configuration file for the json toolchain or runtime at `evals/jv/_score-v1.json`.",
+      "tags": [
+        "step",
+        "configuration"
+      ],
+      "complexity": "complex",
+      "domainMeta": {
+        "entryPoint": "evals/jv/_score-v1.json",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:configuration-and-operations:score-v2-json",
+      "type": "step",
+      "name": "_score-v2.json",
+      "filePath": "evals/jv/_score-v2.json",
+      "summary": "Configuration file for the json toolchain or runtime at `evals/jv/_score-v2.json`.",
+      "tags": [
+        "step",
+        "configuration"
+      ],
+      "complexity": "complex",
+      "domainMeta": {
+        "entryPoint": "evals/jv/_score-v2.json",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "flow:documentation",
+      "type": "flow",
+      "name": "Documentation",
+      "summary": "Files grouped under documentation for repository navigation.",
+      "tags": [
+        "flow"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:documentation:scan-warnings-txt",
+      "type": "step",
+      "name": "scan-warnings.txt",
+      "filePath": ".understand-anything/tmp/scan-warnings.txt",
+      "summary": "Documentation file covering project context for `.understand-anything/tmp/scan-warnings.txt`.",
+      "tags": [
+        "step",
+        "documentation"
+      ],
+      "complexity": "simple",
+      "domainMeta": {
+        "entryPoint": ".understand-anything/tmp/scan-warnings.txt",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:documentation:authors-md",
+      "type": "step",
+      "name": "AUTHORS.md",
+      "filePath": "AUTHORS.md",
+      "summary": "Documentation file covering project context for `AUTHORS.md`.",
+      "tags": [
+        "step",
+        "documentation"
+      ],
+      "complexity": "simple",
+      "domainMeta": {
+        "entryPoint": "AUTHORS.md",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:documentation:changelog-md",
+      "type": "step",
+      "name": "CHANGELOG.md",
+      "filePath": "CHANGELOG.md",
+      "summary": "Documentation file covering project context for `CHANGELOG.md`.",
+      "tags": [
+        "step",
+        "documentation"
+      ],
+      "complexity": "complex",
+      "domainMeta": {
+        "entryPoint": "CHANGELOG.md",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:documentation:claude-md",
+      "type": "step",
+      "name": "CLAUDE.md",
+      "filePath": "CLAUDE.md",
+      "summary": "Documentation file covering project context for `CLAUDE.md`.",
+      "tags": [
+        "step",
+        "documentation"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryPoint": "CLAUDE.md",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:documentation:code-of-conduct-md",
+      "type": "step",
+      "name": "CODE_OF_CONDUCT.md",
+      "filePath": "CODE_OF_CONDUCT.md",
+      "summary": "Documentation file covering project context for `CODE_OF_CONDUCT.md`.",
+      "tags": [
+        "step",
+        "documentation"
+      ],
+      "complexity": "simple",
+      "domainMeta": {
+        "entryPoint": "CODE_OF_CONDUCT.md",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "flow:root-source",
+      "type": "flow",
+      "name": "Root Source",
+      "summary": "Files grouped under root source for repository navigation.",
+      "tags": [
+        "flow"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:root-source:npmrc",
+      "type": "step",
+      "name": ".npmrc",
+      "filePath": ".npmrc",
+      "summary": "Unknown source file at `.npmrc`.",
+      "tags": [
+        "step",
+        "source"
+      ],
+      "complexity": "simple",
+      "domainMeta": {
+        "entryPoint": ".npmrc",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:root-source:notice",
+      "type": "step",
+      "name": "NOTICE",
+      "filePath": "NOTICE",
+      "summary": "Unknown source file at `NOTICE`.",
+      "tags": [
+        "step",
+        "source"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryPoint": "NOTICE",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:root-source:setup-bat",
+      "type": "step",
+      "name": "setup.bat",
+      "filePath": "setup.bat",
+      "summary": "Executable or automation script at `setup.bat`.",
+      "tags": [
+        "step",
+        "script"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryPoint": "setup.bat",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:root-source:setup-command",
+      "type": "step",
+      "name": "setup.command",
+      "filePath": "setup.command",
+      "summary": "Command source file at `setup.command`.",
+      "tags": [
+        "step",
+        "source"
+      ],
+      "complexity": "simple",
+      "domainMeta": {
+        "entryPoint": "setup.command",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:root-source:setup-sh",
+      "type": "step",
+      "name": "setup.sh",
+      "filePath": "setup.sh",
+      "summary": "Executable or automation script at `setup.sh` with 1 functions.",
+      "tags": [
+        "step",
+        "script",
+        "functions"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryPoint": "setup.sh",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "flow:tests",
+      "type": "flow",
+      "name": "Tests",
+      "summary": "Files grouped under tests for repository navigation.",
+      "tags": [
+        "flow"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:tests:briefingview-test-tsx",
+      "type": "step",
+      "name": "BriefingView.test.tsx",
+      "filePath": "viz/src/__tests__/BriefingView.test.tsx",
+      "summary": "Typescript source file at `viz/src/__tests__/BriefingView.test.tsx` with 1 functions.",
+      "tags": [
+        "step",
+        "source",
+        "test",
+        "functions"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryPoint": "viz/src/__tests__/BriefingView.test.tsx",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:tests:deliveryview-test-tsx",
+      "type": "step",
+      "name": "DeliveryView.test.tsx",
+      "filePath": "viz/src/__tests__/DeliveryView.test.tsx",
+      "summary": "Typescript source file at `viz/src/__tests__/DeliveryView.test.tsx` with 1 functions.",
+      "tags": [
+        "step",
+        "source",
+        "test",
+        "functions"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryPoint": "viz/src/__tests__/DeliveryView.test.tsx",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:tests:intakeview-test-tsx",
+      "type": "step",
+      "name": "IntakeView.test.tsx",
+      "filePath": "viz/src/__tests__/IntakeView.test.tsx",
+      "summary": "Typescript source file at `viz/src/__tests__/IntakeView.test.tsx` with 1 functions.",
+      "tags": [
+        "step",
+        "source",
+        "test",
+        "functions"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryPoint": "viz/src/__tests__/IntakeView.test.tsx",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:tests:interviewerpicker-test-tsx",
+      "type": "step",
+      "name": "InterviewerPicker.test.tsx",
+      "filePath": "viz/src/__tests__/InterviewerPicker.test.tsx",
+      "summary": "Typescript source file at `viz/src/__tests__/InterviewerPicker.test.tsx`.",
+      "tags": [
+        "step",
+        "source",
+        "test"
+      ],
+      "complexity": "simple",
+      "domainMeta": {
+        "entryPoint": "viz/src/__tests__/InterviewerPicker.test.tsx",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:tests:mypageview-test-tsx",
+      "type": "step",
+      "name": "MyPageView.test.tsx",
+      "filePath": "viz/src/__tests__/MyPageView.test.tsx",
+      "summary": "Typescript source file at `viz/src/__tests__/MyPageView.test.tsx` with 1 functions.",
+      "tags": [
+        "step",
+        "source",
+        "test",
+        "functions"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryPoint": "viz/src/__tests__/MyPageView.test.tsx",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "flow:bin-source",
+      "type": "flow",
+      "name": "bin Source",
+      "summary": "Files grouped under bin source for repository navigation.",
+      "tags": [
+        "flow"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:bin-source:lavern-js",
+      "type": "step",
+      "name": "lavern.js",
+      "filePath": "bin/lavern.js",
+      "summary": "Javascript source file at `bin/lavern.js`.",
+      "tags": [
+        "step",
+        "source"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryPoint": "bin/lavern.js",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "flow:evals-source",
+      "type": "flow",
+      "name": "evals Source",
+      "summary": "Files grouped under evals source for repository navigation.",
+      "tags": [
+        "flow"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:evals-source:acceleratedtechnologiesholdingcorp-04-24-2003-jsonl",
+      "type": "step",
+      "name": "acceleratedtechnologiesholdingcorp_04_24_2003.jsonl",
+      "filePath": "evals/jv/runs-v3/acceleratedtechnologiesholdingcorp_04_24_2003.jsonl",
+      "summary": "Jsonl source file at `evals/jv/runs-v3/acceleratedtechnologiesholdingcorp_04_24_2003.jsonl`.",
+      "tags": [
+        "step",
+        "source"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryPoint": "evals/jv/runs-v3/acceleratedtechnologiesholdingcorp_04_24_2003.jsonl",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:evals-source:borrowmoneycom-06-11-2020-jsonl",
+      "type": "step",
+      "name": "borrowmoneycom_06_11_2020.jsonl",
+      "filePath": "evals/jv/runs-v3/borrowmoneycom_06_11_2020.jsonl",
+      "summary": "Jsonl source file at `evals/jv/runs-v3/borrowmoneycom_06_11_2020.jsonl`.",
+      "tags": [
+        "step",
+        "source"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryPoint": "evals/jv/runs-v3/borrowmoneycom_06_11_2020.jsonl",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:evals-source:loopindustriesinc-jsonl",
+      "type": "step",
+      "name": "loopindustriesinc..jsonl",
+      "filePath": "evals/jv/runs-v3/loopindustriesinc..jsonl",
+      "summary": "Jsonl source file at `evals/jv/runs-v3/loopindustriesinc..jsonl`.",
+      "tags": [
+        "step",
+        "source"
+      ],
+      "complexity": "simple",
+      "domainMeta": {
+        "entryPoint": "evals/jv/runs-v3/loopindustriesinc..jsonl",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:evals-source:sibannac-12-04-2017-jsonl",
+      "type": "step",
+      "name": "sibannac_12_04_2017.jsonl",
+      "filePath": "evals/jv/runs-v3/sibannac_12_04_2017.jsonl",
+      "summary": "Jsonl source file at `evals/jv/runs-v3/sibannac_12_04_2017.jsonl`.",
+      "tags": [
+        "step",
+        "source"
+      ],
+      "complexity": "simple",
+      "domainMeta": {
+        "entryPoint": "evals/jv/runs-v3/sibannac_12_04_2017.jsonl",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:evals-source:theravancebiopharma-05-08-2020-jsonl",
+      "type": "step",
+      "name": "theravancebiopharma_05_08_2020.jsonl",
+      "filePath": "evals/jv/runs-v3/theravancebiopharma_05_08_2020.jsonl",
+      "summary": "Jsonl source file at `evals/jv/runs-v3/theravancebiopharma_05_08_2020.jsonl`.",
+      "tags": [
+        "step",
+        "source"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryPoint": "evals/jv/runs-v3/theravancebiopharma_05_08_2020.jsonl",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "flow:menubar-source",
+      "type": "flow",
+      "name": "menubar Source",
+      "summary": "Files grouped under menubar source for repository navigation.",
+      "tags": [
+        "flow"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:menubar-source:package-swift",
+      "type": "step",
+      "name": "Package.swift",
+      "filePath": "menubar/Package.swift",
+      "summary": "Swift source file at `menubar/Package.swift`.",
+      "tags": [
+        "step",
+        "source"
+      ],
+      "complexity": "simple",
+      "domainMeta": {
+        "entryPoint": "menubar/Package.swift",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:menubar-source:lavernmenubar-swift",
+      "type": "step",
+      "name": "LavernMenuBar.swift",
+      "filePath": "menubar/Sources/LavernMenuBar.swift",
+      "summary": "Swift source file at `menubar/Sources/LavernMenuBar.swift`.",
+      "tags": [
+        "step",
+        "source"
+      ],
+      "complexity": "complex",
+      "domainMeta": {
+        "entryPoint": "menubar/Sources/LavernMenuBar.swift",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "flow:scripts-source",
+      "type": "flow",
+      "name": "scripts Source",
+      "summary": "Files grouped under scripts source for repository navigation.",
+      "tags": [
+        "flow"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:scripts-source:caddyfile-example",
+      "type": "step",
+      "name": "Caddyfile.example",
+      "filePath": "scripts/Caddyfile.example",
+      "summary": "Example source file at `scripts/Caddyfile.example`.",
+      "tags": [
+        "step",
+        "source"
+      ],
+      "complexity": "simple",
+      "domainMeta": {
+        "entryPoint": "scripts/Caddyfile.example",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:scripts-source:backup-db-sh",
+      "type": "step",
+      "name": "backup-db.sh",
+      "filePath": "scripts/backup-db.sh",
+      "summary": "Executable or automation script at `scripts/backup-db.sh`.",
+      "tags": [
+        "step",
+        "script"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryPoint": "scripts/backup-db.sh",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:scripts-source:build-cloud-docs-ts",
+      "type": "step",
+      "name": "build-cloud-docs.ts",
+      "filePath": "scripts/build-cloud-docs.ts",
+      "summary": "Typescript source file at `scripts/build-cloud-docs.ts` with 1 functions.",
+      "tags": [
+        "step",
+        "source",
+        "functions"
+      ],
+      "complexity": "simple",
+      "domainMeta": {
+        "entryPoint": "scripts/build-cloud-docs.ts",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:scripts-source:build-release-tarball-sh",
+      "type": "step",
+      "name": "build-release-tarball.sh",
+      "filePath": "scripts/build-release-tarball.sh",
+      "summary": "Executable or automation script at `scripts/build-release-tarball.sh`.",
+      "tags": [
+        "step",
+        "script"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryPoint": "scripts/build-release-tarball.sh",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:scripts-source:claw-demo-sh",
+      "type": "step",
+      "name": "claw-demo.sh",
+      "filePath": "scripts/claw-demo.sh",
+      "summary": "Executable or automation script at `scripts/claw-demo.sh`.",
+      "tags": [
+        "step",
+        "script"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryPoint": "scripts/claw-demo.sh",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "flow:site-source",
+      "type": "flow",
+      "name": "site Source",
+      "summary": "Files grouped under site source for repository navigation.",
+      "tags": [
+        "flow"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:site-source:404-html",
+      "type": "step",
+      "name": "404.html",
+      "filePath": "site/404.html",
+      "summary": "Html source file at `site/404.html`.",
+      "tags": [
+        "step",
+        "source"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryPoint": "site/404.html",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:site-source:headers",
+      "type": "step",
+      "name": "_headers",
+      "filePath": "site/_headers",
+      "summary": "Unknown source file at `site/_headers`.",
+      "tags": [
+        "step",
+        "source"
+      ],
+      "complexity": "moderate",
+      "domainMeta": {
+        "entryPoint": "site/_headers",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:site-source:redirects",
+      "type": "step",
+      "name": "_redirects",
+      "filePath": "site/_redirects",
+      "summary": "Unknown source file at `site/_redirects`.",
+      "tags": [
+        "step",
+        "source"
+      ],
+      "complexity": "simple",
+      "domainMeta": {
+        "entryPoint": "site/_redirects",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:site-source:index-html",
+      "type": "step",
+      "name": "index.html",
+      "filePath": "site/architecture/index.html",
+      "summary": "Html source file at `site/architecture/index.html`.",
+      "tags": [
+        "step",
+        "source"
+      ],
+      "complexity": "complex",
+      "domainMeta": {
+        "entryPoint": "site/architecture/index.html",
+        "entryType": "manual"
+      }
+    },
+    {
+      "id": "step:site-source:index-html",
+      "type": "step",
+      "name": "index.html",
+      "filePath": "site/claw/index.html",
+      "summary": "Html source file at `site/claw/index.html`.",
+      "tags": [
+        "step",
+        "source"
+      ],
+      "complexity": "complex",
+      "domainMeta": {
+        "entryPoint": "site/claw/index.html",
+        "entryType": "manual"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "domain:lavern",
+      "target": "flow:understand-anything-source",
+      "type": "contains_flow",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "flow:understand-anything-source",
+      "target": "step:understand-anything-source:understandignore",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "domain:lavern",
+      "target": "flow:configuration-and-operations",
+      "type": "contains_flow",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "flow:configuration-and-operations",
+      "target": "step:configuration-and-operations:env-example",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:configuration-and-operations",
+      "target": "step:configuration-and-operations:gitleaks-toml",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:configuration-and-operations",
+      "target": "step:configuration-and-operations:dryrun-scan-json",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:configuration-and-operations",
+      "target": "step:configuration-and-operations:score-v1-json",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:configuration-and-operations",
+      "target": "step:configuration-and-operations:score-v2-json",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "domain:lavern",
+      "target": "flow:documentation",
+      "type": "contains_flow",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "flow:documentation",
+      "target": "step:documentation:scan-warnings-txt",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:documentation",
+      "target": "step:documentation:authors-md",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:documentation",
+      "target": "step:documentation:changelog-md",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:documentation",
+      "target": "step:documentation:claude-md",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:documentation",
+      "target": "step:documentation:code-of-conduct-md",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "domain:lavern",
+      "target": "flow:root-source",
+      "type": "contains_flow",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "flow:root-source",
+      "target": "step:root-source:npmrc",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:root-source",
+      "target": "step:root-source:notice",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:root-source",
+      "target": "step:root-source:setup-bat",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:root-source",
+      "target": "step:root-source:setup-command",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:root-source",
+      "target": "step:root-source:setup-sh",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "domain:lavern",
+      "target": "flow:tests",
+      "type": "contains_flow",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "flow:tests",
+      "target": "step:tests:briefingview-test-tsx",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:tests",
+      "target": "step:tests:deliveryview-test-tsx",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:tests",
+      "target": "step:tests:intakeview-test-tsx",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:tests",
+      "target": "step:tests:interviewerpicker-test-tsx",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:tests",
+      "target": "step:tests:mypageview-test-tsx",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "domain:lavern",
+      "target": "flow:bin-source",
+      "type": "contains_flow",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "flow:bin-source",
+      "target": "step:bin-source:lavern-js",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "domain:lavern",
+      "target": "flow:evals-source",
+      "type": "contains_flow",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "flow:evals-source",
+      "target": "step:evals-source:acceleratedtechnologiesholdingcorp-04-24-2003-jsonl",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:evals-source",
+      "target": "step:evals-source:borrowmoneycom-06-11-2020-jsonl",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:evals-source",
+      "target": "step:evals-source:loopindustriesinc-jsonl",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:evals-source",
+      "target": "step:evals-source:sibannac-12-04-2017-jsonl",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:evals-source",
+      "target": "step:evals-source:theravancebiopharma-05-08-2020-jsonl",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "domain:lavern",
+      "target": "flow:menubar-source",
+      "type": "contains_flow",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "flow:menubar-source",
+      "target": "step:menubar-source:package-swift",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:menubar-source",
+      "target": "step:menubar-source:lavernmenubar-swift",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "domain:lavern",
+      "target": "flow:scripts-source",
+      "type": "contains_flow",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "flow:scripts-source",
+      "target": "step:scripts-source:caddyfile-example",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:scripts-source",
+      "target": "step:scripts-source:backup-db-sh",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:scripts-source",
+      "target": "step:scripts-source:build-cloud-docs-ts",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:scripts-source",
+      "target": "step:scripts-source:build-release-tarball-sh",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:scripts-source",
+      "target": "step:scripts-source:claw-demo-sh",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "domain:lavern",
+      "target": "flow:site-source",
+      "type": "contains_flow",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "flow:site-source",
+      "target": "step:site-source:404-html",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:site-source",
+      "target": "step:site-source:headers",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:site-source",
+      "target": "step:site-source:redirects",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:site-source",
+      "target": "step:site-source:index-html",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "flow:site-source",
+      "target": "step:site-source:index-html",
+      "type": "flow_step",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ],
+  "layers": [
+    {
+      "id": "layer:domain-flows",
+      "name": "Domain Flows",
+      "description": "Domain, flow, and step nodes derived from the repository knowledge graph.",
+      "nodeIds": [
+        "domain:lavern",
+        "flow:understand-anything-source",
+        "step:understand-anything-source:understandignore",
+        "flow:configuration-and-operations",
+        "step:configuration-and-operations:env-example",
+        "step:configuration-and-operations:gitleaks-toml",
+        "step:configuration-and-operations:dryrun-scan-json",
+        "step:configuration-and-operations:score-v1-json",
+        "step:configuration-and-operations:score-v2-json",
+        "flow:documentation",
+        "step:documentation:scan-warnings-txt",
+        "step:documentation:authors-md",
+        "step:documentation:changelog-md",
+        "step:documentation:claude-md",
+        "step:documentation:code-of-conduct-md",
+        "flow:root-source",
+        "step:root-source:npmrc",
+        "step:root-source:notice",
+        "step:root-source:setup-bat",
+        "step:root-source:setup-command",
+        "step:root-source:setup-sh",
+        "flow:tests",
+        "step:tests:briefingview-test-tsx",
+        "step:tests:deliveryview-test-tsx",
+        "step:tests:intakeview-test-tsx",
+        "step:tests:interviewerpicker-test-tsx",
+        "step:tests:mypageview-test-tsx",
+        "flow:bin-source",
+        "step:bin-source:lavern-js",
+        "flow:evals-source",
+        "step:evals-source:acceleratedtechnologiesholdingcorp-04-24-2003-jsonl",
+        "step:evals-source:borrowmoneycom-06-11-2020-jsonl",
+        "step:evals-source:loopindustriesinc-jsonl",
+        "step:evals-source:sibannac-12-04-2017-jsonl",
+        "step:evals-source:theravancebiopharma-05-08-2020-jsonl",
+        "flow:menubar-source",
+        "step:menubar-source:package-swift",
+        "step:menubar-source:lavernmenubar-swift",
+        "flow:scripts-source",
+        "step:scripts-source:caddyfile-example",
+        "step:scripts-source:backup-db-sh",
+        "step:scripts-source:build-cloud-docs-ts",
+        "step:scripts-source:build-release-tarball-sh",
+        "step:scripts-source:claw-demo-sh",
+        "flow:site-source",
+        "step:site-source:404-html",
+        "step:site-source:headers",
+        "step:site-source:redirects",
+        "step:site-source:index-html",
+        "step:site-source:index-html"
+      ]
+    }
+  ],
+  "tour": [
+    {
+      "order": 1,
+      "title": "Domain Overview",
+      "description": "Top-level domain and derived flows for this repository.",
+      "nodeIds": [
+        "domain:lavern"
+      ]
+    }
+  ]
+}

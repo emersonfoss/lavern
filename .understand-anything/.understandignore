@@ -1,0 +1,68 @@
+# .understandignore — patterns for files/dirs to exclude from analysis
+# Syntax: same as .gitignore (globs, # comments, ! negation, trailing / for dirs)
+# Lines below are suggestions — uncomment to activate.
+# Use ! prefix to force-include something excluded by defaults.
+#
+# Built-in defaults (always excluded unless negated):
+#   node_modules/, .git/, dist/, build/, obj/, *.lock, *.min.js, etc.
+#
+# --- From .gitignore (uncomment to exclude) ---
+
+# .env
+# .env.local
+# .env.*.local
+# *.swp
+# *.swo
+# *~
+# .DS_Store
+# npm-debug.log*
+# /audit-logs/
+# /data/
+# *.db
+# *.db-journal
+# *.db-wal
+# *.db-shm
+# /test-results/
+# .lavern/
+# .shem/
+# salvage-*.ts
+# Test images/
+# .env.save
+# .env.cloud-backup
+# .env.real-bak
+# *.bak
+# .claude/projects/
+# dist/lavern-*.tar.gz
+# .claude/
+# Test material/
+# Pictures/
+# Boris.docx
+# !site/**/*.pdf
+# site/demo.mp4
+# site/demo.mov
+# site/demo/
+# Thumbs.db
+# london
+# TEST_CHECKLIST.md
+# BUGS.md
+# DEV_B_TASKS.md
+# consulting_agreement_finland.docx
+
+# --- Detected directories (uncomment to exclude) ---
+
+# tests/
+# docs/
+# scripts/
+
+# --- Test file patterns (uncomment to exclude) ---
+
+# *.test.*
+# *.spec.*
+# *.snap
+
+# --- Run-specific exclusions (headless analysis 2026-06-12) ---
+# Raw visualization assets and recorded eval-run data (jsonl) — not code.
+/viz/assets-raw/
+/evals/jv/runs-v1/
+/evals/jv/runs-v2/
+/tests/
